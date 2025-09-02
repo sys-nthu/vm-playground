@@ -1,3 +1,9 @@
+*.iso
+*.img
+*.qcow2
+day06*
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
